@@ -1,0 +1,2 @@
+# RoseHome
+Home Assistant Addon
